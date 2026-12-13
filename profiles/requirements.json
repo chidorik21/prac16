@@ -1,0 +1,7 @@
+{
+  "name": "Учебная система обработки обращений",
+  "supported_os": ["Windows", "Linux"],
+  "supported_architectures": ["x86_64", "arm64"],
+  "minimum_python": "3.10",
+  "minimum_free_disk_mb": 300
+}
